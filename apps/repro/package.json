@@ -1,0 +1,34 @@
+{
+  "name": "expo-sdk56-fast-refresh-repro",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "expo": "catalog:",
+    "expo-constants": "catalog:",
+    "expo-dev-client": "catalog:",
+    "expo-linking": "catalog:",
+    "expo-router": "catalog:",
+    "expo-status-bar": "catalog:",
+    "expo-updates": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "react-native": "catalog:",
+    "react-native-safe-area-context": "catalog:",
+    "react-native-screens": "catalog:",
+    "react-native-web": "catalog:"
+  },
+  "devDependencies": {
+    "@types/react": "catalog:",
+    "typescript": "catalog:"
+  },
+  "scripts": {
+    "dev": "bun run dev:on-demand",
+    "dev:on-demand": "EXPO_REPRO_ON_DEMAND_FS=1 EXPO_NO_TELEMETRY=1 expo start --dev-client --lan --scheme sdk56fastrefresh",
+    "dev:full-crawl": "EXPO_REPRO_ON_DEMAND_FS=0 EXPO_NO_TELEMETRY=1 expo start --dev-client --lan --scheme sdk56fastrefresh",
+    "dev:clear": "EXPO_REPRO_ON_DEMAND_FS=1 EXPO_NO_TELEMETRY=1 expo start --dev-client --lan --scheme sdk56fastrefresh --clear",
+    "android": "EXPO_NO_TELEMETRY=1 expo run:android",
+    "ios": "EXPO_NO_TELEMETRY=1 expo run:ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
